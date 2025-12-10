@@ -133,11 +133,11 @@ binary_mrp <- function(variable_name,
 
     if(weighted == TRUE) {
       saveRDS(binary_epred,
-              file = glue::glue("mrp_epreds/{variable_name}_weighted_epred.rds"))
+              file = glue::glue("mrp_epreds/{variable_name}{name_addition}_weighted_epred.rds"))
     }
     else {
       saveRDS(binary_epred,
-              file = glue::glue("mrp_epreds/{variable_name}_epred.rds"))
+              file = glue::glue("mrp_epreds/{variable_name}{name_addition}_epred.rds"))
     }
 
   }
@@ -147,11 +147,11 @@ binary_mrp <- function(variable_name,
 
     if(weighted == TRUE) {
       save(binary_fit,
-           file = glue::glue("mrp_models/{variable_name}_weighted_fit.RData"))
+           file = glue::glue("mrp_models/{variable_name}{name_addition}_weighted_fit.RData"))
     }
     else {
       save(binary_fit,
-              file = glue::glue("mrp_models/{variable_name}_fit.RData"))
+              file = glue::glue("mrp_models/{variable_name}{name_addition}_fit.RData"))
     }
 
   }
