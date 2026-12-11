@@ -47,7 +47,23 @@ set_colors <- function(print = TRUE) {
   libdem_yellow <<- "#FDBB30"
   reform_blue <<- "#23BBD1"
 
+  rp_aw <<- "#4BB9E5"
+  rp_ghd <<- "#EDB84C"
+  rp_wit <<- "#2E8AAF"
+  rp_surveys <<- "#09C3C6"
+  rp_aici <<- "#37547C"
+  rp_sp <<- "#EA9292"
+  rp_gcr <<- "#839CA6"
+  rp_ai <<- "#2EAF93"
 
+  rp_navy <<- "#0C435D"
+  rp_glacier <<- "#7DADC4"
+  rp_teal <<- "#4BE2E5"
+  rp_vivid_aqua <<- "#01C0C3"
+  rp_pale_aqua <<- "#C5DADA"
+  rp_light_gray <<- "#F1F3F3"
+  rp_extra_light_gray <<- "#F4F7F7"
+  rp_white <<- "#FFFFFF"
 
   if(print == TRUE) {
     print("rp_blue, mid_blue, old_mid_blue, light_blue, pale_blue, dark_blue")
@@ -58,6 +74,8 @@ set_colors <- function(print = TRUE) {
     print("pink, sky_blue, army_green, golden_brown, maroon")
     print("republican_red, democrat_blue")
     print("conservative_blue, labour_red, libdem_yellow, reform_blue")
+    print("rp_aw, rp_ghd, rp_wit, rp_surveys, rp_aici, rp_sp, rp_gcr, rp_ai")
+    print("rp_navy, rp_glacier, rp_teal, rp_vivid_aqua, rp_pale_aqua, rp_light_gray, rp_extra_light_gray, rp_white")
   }
 
 }
