@@ -39,7 +39,6 @@ jagg_png <- function(filename = ".png",
       width = width,
       height = height,
       units = units,
-      type = type,
       res = res,
       ...)
 }
