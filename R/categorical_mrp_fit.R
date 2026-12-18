@@ -8,7 +8,7 @@
 #' @param reference_level String. The reference level for the categorical variable. Defaults to \code{"Neither agree nor disagree"}.
 #' @param my_intercept_prior String. Prior for the intercept. Defaults to \code{"normal(0, 2)"}.
 #' @param my_b_prior String. Prior for the coefficients. Defaults to \code{"normal(0, 1)"}.
-#' @param my_sd_prior String. Prior for the standard deviation of random effects. Defaults to \code{"exponential(3)"}.
+#' @param my_sd_prior String. Prior for the standard deviation of random effects. Defaults to \code{"exponential(2)"}.
 #' @param save_model Logical. If \code{TRUE}, saves the fitted model object. Defaults to \code{save_my_model}.
 #' @param my_init Initial values for the model. Defaults to \code{0}.
 #' @param my_refresh Numeric. Frequency of progress updates during model fitting. Defaults to \code{100}.
@@ -35,7 +35,7 @@ categorical_mrp_fit <- function(variable_name,
                                 reference_level = "Neither agree nor disagree",
                                 my_intercept_prior = "normal(0, 2)",
                                 my_b_prior = "normal(0, 1)",
-                                my_sd_prior = "exponential(3)",
+                                my_sd_prior = "exponential(2)",
                                 save_model = save_my_model,
                                 my_init = 0,
                                 my_refresh = 100,

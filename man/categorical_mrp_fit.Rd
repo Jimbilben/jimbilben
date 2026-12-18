@@ -11,7 +11,7 @@ categorical_mrp_fit(
   reference_level = "Neither agree nor disagree",
   my_intercept_prior = "normal(0, 2)",
   my_b_prior = "normal(0, 1)",
-  my_sd_prior = "exponential(3)",
+  my_sd_prior = "exponential(2)",
   save_model = save_my_model,
   my_init = 0,
   my_refresh = 100,
@@ -35,7 +35,7 @@ categorical_mrp_fit(
 
 \item{my_b_prior}{String. Prior for the coefficients. Defaults to \code{"normal(0, 1)"}.}
 
-\item{my_sd_prior}{String. Prior for the standard deviation of random effects. Defaults to \code{"exponential(3)"}.}
+\item{my_sd_prior}{String. Prior for the standard deviation of random effects. Defaults to \code{"exponential(2)"}.}
 
 \item{save_model}{Logical. If \code{TRUE}, saves the fitted model object. Defaults to \code{save_my_model}.}
 
